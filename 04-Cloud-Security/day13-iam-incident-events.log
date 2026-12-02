@@ -1,0 +1,11 @@
+2026-12-02 09:00:12 CONSOLE_LOGIN user=contractor.user src=198.51.100.42 mfa=false outcome=SUCCESS
+
+2026-12-02 09:03:20 CREATE_ACCESS_KEY user=contractor.user src=198.51.100.42 outcome=SUCCESS
+
+2026-12-02 09:05:44 ATTACH_USER_POLICY user=contractor.user target=contractor.user policy=AdministratorAccess src=198.51.100.42 outcome=SUCCESS
+
+2026-12-02 09:07:10 LIST_BUCKETS user=contractor.user src=198.51.100.42 outcome=SUCCESS
+
+2026-12-02 09:08:35 GET_CALLER_IDENTITY user=contractor.user src=198.51.100.42 outcome=SUCCESS
+
+2026-12-02 09:10:18 CONSOLE_LOGIN user=contractor.user src=203.0.113.77 mfa=false outcome=FAILED
