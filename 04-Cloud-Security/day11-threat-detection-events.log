@@ -1,0 +1,8 @@
+2026-12-02 09:10:12 ALLOW src=10.0.2.25 dst=203.0.113.45 port=443 process=chrome.exe
+2026-12-02 09:11:20 ALLOW src=10.0.2.25 dst=203.0.113.45 port=443 process=chrome.exe
+2026-12-02 09:12:05 ALLOW src=10.0.2.25 dst=198.51.100.88 port=4444 process=unknown.exe
+2026-12-02 09:12:40 BLOCK src=10.0.2.25 dst=198.51.100.88 port=4444 process=unknown.exe
+2026-12-02 09:13:15 ALLOW src=10.0.2.25 dst=198.51.100.88 port=4444 process=unknown.exe
+2026-12-02 09:14:02 ALLOW src=10.0.2.25 dst=203.0.113.60 port=80 process=chrome.exe
+2026-12-02 09:15:11 ALLOW src=10.0.2.25 dst=198.51.100.88 port=4444 process=unknown.exe
+2026-12-02 09:16:30 BLOCK src=10.0.2.25 dst=198.51.100.88 port=4444 process=unknown.exe
