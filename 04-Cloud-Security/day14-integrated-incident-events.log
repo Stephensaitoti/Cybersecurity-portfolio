@@ -1,0 +1,9 @@
+2026-12-02 10:00:12 AUTH_FAILED user=finance.operator src=192.0.2.55 mfa=false outcome=FAILED
+2026-12-02 10:01:08 AUTH_FAILED user=finance.operator src=192.0.2.55 mfa=false outcome=FAILED
+2026-12-02 10:02:02 CONSOLE_LOGIN user=finance.operator src=192.0.2.55 mfa=false outcome=SUCCESS
+2026-12-02 10:03:30 CREATE_ACCESS_KEY user=finance.operator src=192.0.2.55 outcome=SUCCESS
+2026-12-02 10:04:10 ATTACH_USER_POLICY user=finance.operator target=finance.operator policy=AdministratorAccess src=192.0.2.55 outcome=SUCCESS
+2026-12-02 10:06:25 LIST_BUCKETS user=finance.operator src=192.0.2.55 outcome=SUCCESS
+2026-12-02 10:08:15 GET_OBJECT user=finance.operator bucket=payroll-archive key=payroll-2026.csv src=192.0.2.55 outcome=SUCCESS
+2026-12-02 10:09:42 SECURITY_GROUP_CHANGE actor=finance.operator port=22 cidr=0.0.0.0/0 src=192.0.2.55 outcome=SUCCESS
+2026-12-02 10:12:01 AUTH_FAILED user=finance.operator src=198.51.100.77 mfa=false outcome=FAILED
